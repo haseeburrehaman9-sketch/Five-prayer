@@ -1,0 +1,18 @@
+{
+  "name": "Five Prayer — Namaz, Azaan & Quran",
+  "short_name": "Five Prayer",
+  "description": "Location-based Namaz timings, automatic Azaan alerts, full 114-Surah Quran Pak, 360° Qibla compass, Tasbeeh & Azkar.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
